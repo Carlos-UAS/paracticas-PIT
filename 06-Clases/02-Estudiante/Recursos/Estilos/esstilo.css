@@ -1,0 +1,57 @@
+#divEncabezado{
+    width: 450px;
+    border: 1px solid rgb(95, 133, 78);
+    padding: 10px;
+    margin: 20px;
+    background-color: rgb(109, 109, 224);
+    position: absolute; top: 50px;left: 400px;
+    text-align: center;
+    /*transform: rotate(50deg);*/
+    border-radius: 10px;
+    color: aliceblue;
+}
+
+#divCuerpo{
+    position: absolute; top: 150px;left: 400px;
+    width: 450px;
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+    height: 280px;
+    background-color: rgb(224, 224, 237);
+    border-radius: 10px;
+}
+#valoresLista{
+    position: absolute;top:10px;left: 50px ;
+    width: 240px;
+    text-align: center;
+}
+li{
+     width: 220px;
+     text-align: center;
+}
+
+
+#botonMostrar{
+    position: absolute;top:225px;left: 100px ;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#botonBorrar{
+    position: absolute;top:225px;left: 270px ;
+}
+.divResultado{
+    position: absolute;top:420px;left: 400px ;
+    width: 450px;
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+    height: 120px;
+    background-color: rgb(224, 224, 237);
+    border-radius: 10px;
+    text-align: center;
+   
+}
+body{
+    background-color: rgb(190, 247, 255);
+}

@@ -1,0 +1,18 @@
+header{
+    font-size: 55px;
+    background-color: rgb(253, 245, 157);
+
+}
+body{
+    background-color: rgb(255, 247, 187);
+}
+input{
+    height: 40px;
+    width: 400px;
+    border: 2px solid;
+    border-radius: 10px;
+}
+::placeholder{
+    font-size: 20px;
+    color: black;
+}
